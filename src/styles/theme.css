@@ -1,0 +1,59 @@
+/* Theme variables for the Pokémon Battle Game */
+:root {
+  /* Primary colors */
+  --color-pokemon-red: #ef4444;
+  --color-pokemon-blue: #3b82f6;
+  --color-pokemon-yellow: #fbbf24;
+  --color-pokemon-green: #10b981;
+  --color-pokemon-purple: #8b5cf6;
+  --color-pokemon-pink: #ec4899;
+
+  /* Neutral colors */
+  --color-pokemon-brown: #92400e;
+  --color-pokemon-gray: #6b7280;
+  --color-pokemon-black: #1f2937;
+  --color-pokemon-white: #d5d6d8;
+
+  /* Game UI colors */
+  --color-background: var(--color-pokemon-white);
+  --color-text: var(--color-pokemon-black);
+  --color-primary: var(--color-pokemon-red);
+  --color-secondary: var(--color-pokemon-blue);
+  --color-accent: var(--color-pokemon-yellow);
+
+  /* Font families */
+  --font-pixel: "VT323", monospace;
+  --font-retro: "Press Start 2P", cursive;
+
+  /* Animations */
+  --animation-speed-slow: 3s;
+  --animation-speed-normal: 1s;
+  --animation-speed-fast: 0.3s;
+}
+
+/* Classic gameboy theme */
+.theme-classic {
+  --color-background: #9bbc0f;
+  --color-text: #0f380f;
+  --color-primary: #306230;
+  --color-secondary: #0f380f;
+  --color-accent: #8bac0f;
+}
+
+/* Dark theme */
+.theme-dark {
+  --color-background: #121212;
+  --color-text: #bbb7b7;
+  --color-primary: #bb86fc;
+  --color-secondary: #03dac6;
+  --color-accent: #cf6679;
+}
+
+/* Modern theme */
+.theme-modern {
+  --color-background: #ffffff;
+  --color-text: #333333;
+  --color-primary: #6200ee;
+  --color-secondary: #03dac5;
+  --color-accent: #ff4081;
+}

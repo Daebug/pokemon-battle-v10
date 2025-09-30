@@ -1,0 +1,272 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap");
+@import "tailwindcss";
+@import "./styles/tailwind-utilities.css";
+@import "./styles/theme.css";
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #e2e4e8;
+  font-family: "VT323", monospace;
+  color: #1f1e1e;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.pokemon-card {
+  border: 4px solid #000000;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.pokemon-card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transform: scale(1.05);
+}
+
+.pokemon-button {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  font-family: "Press Start 2P", cursive;
+  color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+}
+
+.pokemon-button:hover {
+  transform: scale(1.05);
+}
+
+.pokemon-button:active {
+  transform: scale(0.95);
+}
+
+.pokemon-button-primary {
+  background-color: #ff0000;
+}
+
+.pokemon-button-primary:hover {
+  background-color: #dc2626;
+}
+
+.pokemon-button-secondary {
+  background-color: #0000ff;
+}
+
+.pokemon-button-secondary:hover {
+  background-color: #2563eb;
+}
+
+.container-game {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-game {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-game {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.pixel-border {
+  border: 4px solid #000000;
+  box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 0.7);
+}
+
+.pixel-text {
+  font-family: "VT323", monospace;
+}
+
+.game-title {
+  font-family: "Press Start 2P", cursive;
+  font-size: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .game-title {
+    font-size: 1.875rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .game-title {
+    font-size: 2.25rem;
+  }
+}
+
+.section-title {
+  font-family: "Press Start 2P", cursive;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: #000000;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+.pokemon-input {
+  border: 4px solid #000000;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  font-family: "VT323", monospace;
+  background-color: #ffffff;
+}
+
+.pokemon-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #ffd700;
+}
+
+/* Animation classes */
+.battle-shake {
+  animation: shake 0.5s;
+}
+
+.fade-in {
+  animation: fadeIn 0.5s;
+}
+
+.slide-in {
+  animation: slideIn 0.5s;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-5px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Type colors */
+.type-normal {
+  background-color: #9ca3af;
+}
+
+.type-fire {
+  background-color: #ef4444;
+}
+
+.type-water {
+  background-color: #3b82f6;
+}
+
+.type-grass {
+  background-color: #22c55e;
+}
+
+.type-electric {
+  background-color: #fbbf24;
+}
+
+.type-ice {
+  background-color: #93c5fd;
+}
+
+.type-fighting {
+  background-color: #b91c1c;
+}
+
+.type-poison {
+  background-color: #7e22ce;
+}
+
+.type-ground {
+  background-color: #d97706;
+}
+
+.type-flying {
+  background-color: #818cf8;
+}
+
+.type-psychic {
+  background-color: #f472b6;
+}
+
+.type-bug {
+  background-color: #16a34a;
+}
+
+.type-rock {
+  background-color: #ca8a04;
+}
+
+.type-ghost {
+  background-color: #6b21a8;
+}
+
+.type-dark {
+  background-color: #1f2937;
+}
+
+.type-dragon {
+  background-color: #4338ca;
+}
+
+.type-steel {
+  background-color: #6b7280;
+}
+
+.type-fairy {
+  background-color: #f9a8d4;
+}

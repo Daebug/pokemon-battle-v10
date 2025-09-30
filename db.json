@@ -1,0 +1,358 @@
+{
+  "favorites": [
+    {
+      "id": 3,
+      "name": "venusaur",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+      "stats": [
+        {
+          "base_stat": 80,
+          "effort": 0,
+          "stat": {
+            "name": "hp",
+            "url": "https://pokeapi.co/api/v2/stat/1/"
+          }
+        },
+        {
+          "base_stat": 82,
+          "effort": 0,
+          "stat": {
+            "name": "attack",
+            "url": "https://pokeapi.co/api/v2/stat/2/"
+          }
+        },
+        {
+          "base_stat": 83,
+          "effort": 0,
+          "stat": {
+            "name": "defense",
+            "url": "https://pokeapi.co/api/v2/stat/3/"
+          }
+        },
+        {
+          "base_stat": 100,
+          "effort": 2,
+          "stat": {
+            "name": "special-attack",
+            "url": "https://pokeapi.co/api/v2/stat/4/"
+          }
+        },
+        {
+          "base_stat": 100,
+          "effort": 1,
+          "stat": {
+            "name": "special-defense",
+            "url": "https://pokeapi.co/api/v2/stat/5/"
+          }
+        },
+        {
+          "base_stat": 80,
+          "effort": 0,
+          "stat": {
+            "name": "speed",
+            "url": "https://pokeapi.co/api/v2/stat/6/"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ivysaur",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+      "stats": [
+        {
+          "base_stat": 60,
+          "effort": 0,
+          "stat": {
+            "name": "hp",
+            "url": "https://pokeapi.co/api/v2/stat/1/"
+          }
+        },
+        {
+          "base_stat": 62,
+          "effort": 0,
+          "stat": {
+            "name": "attack",
+            "url": "https://pokeapi.co/api/v2/stat/2/"
+          }
+        },
+        {
+          "base_stat": 63,
+          "effort": 0,
+          "stat": {
+            "name": "defense",
+            "url": "https://pokeapi.co/api/v2/stat/3/"
+          }
+        },
+        {
+          "base_stat": 80,
+          "effort": 1,
+          "stat": {
+            "name": "special-attack",
+            "url": "https://pokeapi.co/api/v2/stat/4/"
+          }
+        },
+        {
+          "base_stat": 80,
+          "effort": 1,
+          "stat": {
+            "name": "special-defense",
+            "url": "https://pokeapi.co/api/v2/stat/5/"
+          }
+        },
+        {
+          "base_stat": 60,
+          "effort": 0,
+          "stat": {
+            "name": "speed",
+            "url": "https://pokeapi.co/api/v2/stat/6/"
+          }
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "name": "31",
+      "pokemons": [
+        {
+          "id": 1,
+          "name": "bulbasaur",
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+          "stats": {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "special-attack": 65,
+            "special-defense": 65,
+            "speed": 45
+          }
+        },
+        {
+          "id": 59,
+          "name": "arcanine",
+          "types": [
+            "fire"
+          ],
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+          "stats": {
+            "hp": 90,
+            "attack": 110,
+            "defense": 80,
+            "special-attack": 100,
+            "special-defense": 80,
+            "speed": 95
+          }
+        }
+      ],
+      "updatedAt": "2025-04-21T05:20:43.925Z",
+      "id": "a452"
+    }
+  ],
+  "history": [
+    {
+      "id": 1745220899000,
+      "type": "single",
+      "timestamp": "2025-04-21T07:34:59.000Z",
+      "playerPokemon": {
+        "id": 582,
+        "name": "vanillite",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/582.png"
+      },
+      "aiPokemon": {
+        "id": 392,
+        "name": "infernape",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/392.png"
+      },
+      "winner": "player",
+      "log": [
+        "Battle started between vanillite and infernape!",
+        "vanillite used undefined! 21 damage!",
+        "infernape used undefined! 22 damage!",
+        "vanillite used undefined! 20 damage!",
+        "infernape used undefined! 23 damage!",
+        "vanillite used undefined! 23 damage!",
+        "infernape used undefined! 23 damage! A critical hit!",
+        "vanillite used undefined! 21 damage!",
+        "infernape used undefined! 21 damage!",
+        "vanillite used undefined! 21 damage! A critical hit! infernape fainted!"
+      ]
+    },
+    {
+      "id": 1745221282758,
+      "type": "single",
+      "timestamp": "2025-04-21T07:41:22.758Z",
+      "playerPokemon": {
+        "id": 466,
+        "name": "electivire",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/466.png"
+      },
+      "aiPokemon": {
+        "id": 255,
+        "name": "torchic",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/255.png"
+      },
+      "winner": "player",
+      "log": [
+        "Battle started between electivire and torchic!",
+        "electivire used undefined! 66 damage! torchic fainted!"
+      ]
+    },
+    {
+      "id": 1745221330815,
+      "type": "single",
+      "timestamp": "2025-04-21T07:42:10.815Z",
+      "playerPokemon": {
+        "id": 297,
+        "name": "hariyama",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/297.png"
+      },
+      "aiPokemon": {
+        "id": 143,
+        "name": "snorlax",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png"
+      },
+      "winner": "player",
+      "log": [
+        "Battle started between hariyama and snorlax!",
+        "hariyama used undefined! 23 damage!",
+        "snorlax used undefined! 23 damage!",
+        "hariyama used undefined! 21 damage!",
+        "snorlax used undefined! 20 damage!",
+        "hariyama used undefined! 23 damage!",
+        "snorlax used undefined! 21 damage!",
+        "hariyama used undefined! 23 damage!",
+        "snorlax used undefined! 23 damage!",
+        "hariyama used undefined! 22 damage! snorlax fainted!"
+      ]
+    },
+    {
+      "id": 1745221640947,
+      "type": "single",
+      "timestamp": "2025-04-21T07:47:20.947Z",
+      "playerPokemon": {
+        "id": 694,
+        "name": "helioptile",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/694.png"
+      },
+      "aiPokemon": {
+        "id": 34,
+        "name": "nidoking",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png"
+      },
+      "winner": "player",
+      "log": [
+        "Battle started between helioptile and nidoking!",
+        "helioptile used undefined! 23 damage!",
+        "nidoking used undefined! 23 damage!",
+        "helioptile used undefined! 22 damage!",
+        "nidoking used undefined! 23 damage!",
+        "helioptile used undefined! 23 damage!",
+        "nidoking used undefined! 21 damage!",
+        "helioptile used undefined! 20 damage!",
+        "nidoking used undefined! 22 damage!",
+        "helioptile used undefined! 20 damage! nidoking fainted!"
+      ]
+    },
+    {
+      "id": 1745221670548,
+      "type": "single",
+      "timestamp": "2025-04-21T07:47:50.548Z",
+      "playerPokemon": {
+        "id": 330,
+        "name": "flygon",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/330.png"
+      },
+      "aiPokemon": {
+        "id": 132,
+        "name": "ditto",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png"
+      },
+      "winner": "player",
+      "log": [
+        "Battle started between flygon and ditto!",
+        "flygon used undefined! 21 damage!",
+        "ditto used undefined! 20 damage!",
+        "flygon used undefined! 22 damage!",
+        "ditto used undefined! 20 damage!",
+        "flygon used undefined! 21 damage!",
+        "ditto used undefined! 22 damage!",
+        "flygon used undefined! 22 damage!",
+        "ditto used undefined! 21 damage!",
+        "flygon used undefined! 22 damage! A critical hit! ditto fainted!"
+      ]
+    },
+    {
+      "id": 1745222397407,
+      "type": "team",
+      "timestamp": "2025-04-21T07:59:57.407Z",
+      "playerTeam": [
+        {
+          "id": 1,
+          "name": "bulbasaur",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+        },
+        {
+          "id": 59,
+          "name": "arcanine",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png"
+        }
+      ],
+      "aiTeam": [
+        {
+          "id": 105,
+          "name": "marowak",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png"
+        },
+        {
+          "id": 100,
+          "name": "voltorb",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png"
+        },
+        {
+          "id": 112,
+          "name": "rhydon",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png"
+        },
+        {
+          "id": 116,
+          "name": "horsea",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png"
+        }
+      ],
+      "winner": "ai",
+      "log": [
+        "Battle started between bulbasaur and marowak!",
+        "bulbasaur used tackle! 7 damage!",
+        "marowak used undefined! 33 damage!",
+        "bulbasaur used tail-whip! 9 damage!",
+        "You sent out arcanine!",
+        "marowak used undefined! 36 damage!",
+        "arcanine used tail-whip! 23 damage!",
+        "marowak used undefined! 22 damage!",
+        "AI sent out voltorb!",
+        "arcanine used tail-whip! 23 damage! A critical hit!",
+        "voltorb used undefined! 9 damage!",
+        "arcanine used scratch! 38 damage!",
+        "voltorb used undefined! 8 damage!",
+        "AI sent out rhydon!",
+        "arcanine used scratch! 38 damage!",
+        "rhydon used undefined! 35 damage! A critical hit!",
+        "arcanine used tail-whip! 10 damage! It's not very effective...",
+        "rhydon used undefined! 33 damage!"
+      ]
+    }
+  ]
+}
